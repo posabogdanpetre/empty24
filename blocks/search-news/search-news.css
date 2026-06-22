@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+main > div,
+main > .section,
+main > .section:first-of-type {
+  margin: 0;
+}
+main > .section > div {
+  max-width: none;
+  padding: 0;
+}
+body {
+  overflow: auto;
+}
+
+main .search-news {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: 8px;
+  max-width: 780px;
+  margin: 0 auto;
+  position: relative;
+}
+
+main .search-news .carousel-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+main .search-news .carousel {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 0;
+}
+
+main .search-news .carousel::-webkit-scrollbar {
+  display: none;
+}
+
+main .search-news .news-card {
+  flex: 0 0 220px;
+  height: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  scroll-snap-align: start;
+  box-sizing: border-box;
+  position: relative;
+}
+
+main .search-news .card-image {
+  position: relative;
+  flex: 6;
+  width: 100%;
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main .search-news .card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+main .search-news .cta-overlay {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #109e49;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 13px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  z-index: 2;
+}
+
+main .search-news .cta-overlay:hover {
+  opacity: 0.85;
+}
+
+main .search-news .cta-overlay:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+main .search-news .card-content {
+  flex: 4;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: hidden;
+}
+
+main .search-news .card-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+main .search-news .card-description {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.4;
+  opacity: 0.78;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+main .search-news .category-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.15);
+  margin-top: 4px;
+  align-self: flex-start;
+}
+
+main .search-news .nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.9);
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  font-size: 16px;
+  color: #333;
+  transition: background 0.15s;
+}
+
+main .search-news .nav-arrow:hover {
+  background: rgba(255,255,255,1);
+}
+
+main .search-news .nav-arrow:focus-visible {
+  outline: 2px solid #109e49;
+  outline-offset: 2px;
+}
+
+main .search-news .nav-arrow.left {
+  left: 8px;
+}
+
+main .search-news .nav-arrow.right {
+  right: 8px;
+}
+
+main .search-news .fade-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 60px;
+  pointer-events: none;
+  border-radius: 0 10px 10px 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  main .search-news { background: transparent; }
+  main .search-news .nav-arrow { background: rgba(50,50,50,0.9); color: #fff; }
+  main .search-news .nav-arrow:hover { background: rgba(50,50,50,1); }
+}
+
+body.dark main .search-news { background: transparent; }
+body.dark main .search-news .nav-arrow { background: rgba(50,50,50,0.9); color: #fff; }
+body.dark main .search-news .nav-arrow:hover { background: rgba(50,50,50,1); }
