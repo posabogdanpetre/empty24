@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+main > div,
+main > .section,
+main > .section:first-of-type {
+  margin: 0;
+}
+main > .section > div {
+  max-width: none;
+  padding: 0;
+}
+body {
+  overflow: auto;
+}
+
+main .get-article-details {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main .get-article-details .article-card {
+  display: flex;
+  flex-direction: row;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 645px;
+  height: 280px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+main .get-article-details .article-image-container {
+  position: relative;
+  flex: 0 0 260px;
+  height: 100%;
+}
+
+main .get-article-details .article-image-container img,
+main .get-article-details .article-image-container .image-fallback {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+main .get-article-details .article-cta {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 16px;
+  background: #378ef0;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  white-space: nowrap;
+}
+
+main .get-article-details .article-cta:hover {
+  opacity: 0.9;
+}
+
+main .get-article-details .article-content {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #333333;
+}
+
+main .get-article-details .article-category {
+  display: inline-block;
+  padding: 4px 10px;
+  background: rgba(55, 142, 240, 0.12);
+  color: #378ef0;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  width: fit-content;
+}
+
+main .get-article-details .article-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+main .get-article-details .article-description {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 0.78;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  main .get-article-details {
+    background: #111;
+  }
+  main .get-article-details .article-card {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+  main .get-article-details .article-content {
+    background: #1a1a1a;
+    color: #ffffff;
+  }
+  main .get-article-details .article-category {
+    background: rgba(55, 142, 240, 0.25);
+    color: #5ba3ff;
+  }
+}
+
+body.dark main .get-article-details {
+  background: #111;
+}
+body.dark main .get-article-details .article-card {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+body.dark main .get-article-details .article-content {
+  background: #1a1a1a;
+  color: #ffffff;
+}
+body.dark main .get-article-details .article-category {
+  background: rgba(55, 142, 240, 0.25);
+  color: #5ba3ff;
+}
